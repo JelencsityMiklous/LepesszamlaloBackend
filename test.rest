@@ -1,0 +1,50 @@
+### GET / route
+
+GET http://localhost:3000
+Content-Type: application/json
+
+### GET users
+
+GET http://localhost:3000/users
+Content-Type:  application/json
+
+### GET one user
+
+GET http://localhost:3000/users/
+Content-Type: application/json
+
+### POST new user
+
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+    "name": "Bence",
+    "email":"teszt@gmail.com",
+    "password": "titkos"
+}
+
+
+
+
+### DELETE user by id
+
+DELETE http://localhost:3000/users/2
+Content-Type:  application/json
+
+{
+    "name": "Bence",
+    "age":20,
+    "gender": "male"
+}
+
+### PATCH user by id
+PATCH http://localhost:3000/users/1
+Content-Type: application/json
+
+{
+    "id": 1,
+    "name": "Béla",
+    "age": 25,
+    "gender": "male"
+}

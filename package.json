@@ -1,0 +1,30 @@
+{
+  "name": "lepesszamlaloo",
+  "version": "1.0.0",
+  "description": "Backend",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server",
+    "dev": "nodemon server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JelencsityMiklous/LepesszamlaloBackend.git"
+  },
+  "author": "JM",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JelencsityMiklous/LepesszamlaloBackend/issues"
+  },
+  "homepage": "https://github.com/JelencsityMiklous/LepesszamlaloBackend#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
